@@ -33,8 +33,8 @@
     }
   </script>
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
-  <link rel="stylesheet" href="style.css?v=beta-1" />
-  <script type="module" src="./js/home-page.js?v=perf-1"></script>
+  <link rel="stylesheet" href="style.css?v=nav-stable-1" />
+  <script type="module" src="./js/home-page.js?v=nav-stable-1"></script>
 </head>
 <body data-title-key="home.title">
   <header class="topbar">
@@ -50,7 +50,7 @@
       <a href="things.html" data-i18n="nav.things">Что делать</a>
       <a href="tickets.html" data-i18n="nav.tickets">Билеты</a>
       <a href="account.html" data-i18n="nav.account">Профиль</a>
-    </nav>
+    <span data-nav-placeholder="currency" aria-hidden="true"></span><span data-nav-placeholder="language" aria-hidden="true"></span><span class="auth-status" aria-live="polite"></span></nav>
     <button id="homeNavToggle" class="home-nav-toggle" type="button" aria-expanded="false" aria-controls="homeNavigation" aria-label="Åpne meny">
       <span aria-hidden="true"></span>
     </button>

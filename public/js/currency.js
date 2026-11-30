@@ -1,4 +1,4 @@
-import { createPopupController } from "./popup-controller.js?v=js-recovery-1";
+import { createPopupController } from "./popup-controller.js?v=nav-stable-1";
 
 const STORAGE_KEY = "tripplannerCurrency";
 
@@ -22,6 +22,7 @@ export function initCurrencySelector() {
   }
 
   const currentCurrency = getCurrentCurrency();
+  nav.querySelector('[data-nav-placeholder="currency"]')?.remove();
   const wrapper = document.createElement("div");
   wrapper.className = "currency-switcher";
   wrapper.innerHTML = `

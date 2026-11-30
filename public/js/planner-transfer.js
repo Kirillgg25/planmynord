@@ -1,4 +1,4 @@
-﻿const PLANNER_DRAFT_KEY = "tripplanner_planner_draft";
+const PLANNER_DRAFT_KEY = "tripplanner_planner_draft";
 
 export function storePlannerDraft(data) {
   sessionStorage.setItem(PLANNER_DRAFT_KEY, JSON.stringify(data));

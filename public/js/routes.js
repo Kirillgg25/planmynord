@@ -1,4 +1,4 @@
-﻿export const norwayCities = [
+export const norwayCities = [
   "Oslo",
   "Drammen",
   "Kristiansand",

@@ -1,4 +1,4 @@
-﻿export const cityData = {
+export const cityData = {
   Oslo: {
     stops: ["Drammen", "Geilo", "Voss","Kongsberg"],
     hotel: "Budsjett-hotell / hostel",

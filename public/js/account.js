@@ -5,9 +5,9 @@ import {
   registerUser,
   resendVerification,
   updateAuthNav
-} from "./auth.js?v=js-recovery-1";
-import { initCurrencySelector } from "./currency.js?v=js-recovery-1";
-import { applyTranslations, initLanguageSelector, getLanguage, t } from "./i18n.js?v=perf-1";
+} from "./auth.js?v=nav-stable-1";
+import { initCurrencySelector } from "./currency.js?v=nav-stable-1";
+import { applyTranslations, initLanguageSelector, getLanguage, t } from "./i18n.js?v=nav-stable-1";
 
 const registerForm = document.getElementById("registerForm");
 const loginForm = document.getElementById("loginForm");

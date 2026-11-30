@@ -1,6 +1,6 @@
-import { getCurrentUser, updateAuthNav } from "./auth.js?v=js-recovery-1";
-import { getPlaceLabel, placeGroups } from "./data.js?v=js-recovery-1";
-import { getLanguage, initLanguageSelector, t } from "./i18n.js?v=perf-1";
+import { getCurrentUser, updateAuthNav } from "./auth.js?v=nav-stable-1";
+import { getPlaceLabel, placeGroups } from "./data.js?v=nav-stable-1";
+import { getLanguage, initLanguageSelector, t } from "./i18n.js?v=nav-stable-1";
 // Guide copy is translated separately from place IDs, map queries and URLs.
 const phrases = {
   'Søk etter by': ['Search cities','Поиск города'],
@@ -65,11 +65,11 @@ function dayCount(days, language) {
   const forms = language === 'ru' ? {one:'день',few:'дня',many:'дней',other:'дня'} : language === 'no' ? {one:'dag',other:'dager'} : {one:'day',other:'days'};
   return `${days} ${forms[category] || forms.other}`;
 }
-import { storePlannerDraft } from "./planner-transfer.js?v=js-recovery-1";
-import { MAPBOX_ACCESS_TOKEN, getPlaceCenter } from "./mapbox-config.js?v=js-recovery-1";
-import { escapeHtml } from "./html-utils.js?v=js-recovery-1";
-import { enhanceSelectMenu } from "./select-menu.js?v=js-recovery-1";
-import { createDateRangePicker } from "./date-picker.js?v=js-recovery-1";
+import { storePlannerDraft } from "./planner-transfer.js?v=nav-stable-1";
+import { MAPBOX_ACCESS_TOKEN, getPlaceCenter } from "./mapbox-config.js?v=nav-stable-1";
+import { escapeHtml } from "./html-utils.js?v=nav-stable-1";
+import { enhanceSelectMenu } from "./select-menu.js?v=nav-stable-1";
+import { createDateRangePicker } from "./date-picker.js?v=nav-stable-1";
 import {
   createInteractiveMap,
   createLngLatBounds,
@@ -77,7 +77,7 @@ import {
   createNavigationControl,
   createPopup,
   isMapRendererAvailable
-} from "./map-engine.js?v=js-recovery-1";
+} from "./map-engine.js?v=nav-stable-1";
 
 const phraseTranslations = {
   ru: {

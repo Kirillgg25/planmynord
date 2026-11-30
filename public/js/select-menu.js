@@ -1,5 +1,5 @@
-import { escapeHtml } from "./html-utils.js?v=js-recovery-1";
-import { createPopupController } from "./popup-controller.js?v=js-recovery-1";
+import { escapeHtml } from "./html-utils.js?v=nav-stable-1";
+import { createPopupController } from "./popup-controller.js?v=nav-stable-1";
 
 export function enhanceSelectMenu(select) {
   if (!select || select.dataset.selectMenuReady === "true") return null;

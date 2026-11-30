@@ -1,5 +1,5 @@
-import { initCurrencySelector } from "./currency.js?v=js-recovery-1";
-import { initLanguageSelector } from "./i18n.js?v=perf-1";
+import { initCurrencySelector } from "./currency.js?v=nav-stable-1";
+import { initLanguageSelector } from "./i18n.js?v=nav-stable-1";
 
 const legacyCleanRoute = {
   "/planner": "/planner.html",
@@ -29,12 +29,12 @@ const scheduleWhenIdle = (callback) => {
 
 // Authentication status is useful in the header, but it is not needed to paint the page.
 window.addEventListener("load", () => scheduleWhenIdle(async () => {
-  const { updateAuthNav } = await import("./auth.js?v=js-recovery-1");
+  const { updateAuthNav } = await import("./auth.js?v=nav-stable-1");
   await updateAuthNav();
 }), { once: true });
 
 // The help widget is secondary UI; load it after the initial page resources settle.
-window.addEventListener("load", () => scheduleWhenIdle(() => import("./support-chat.js?v=js-recovery-1")), { once: true });
+window.addEventListener("load", () => scheduleWhenIdle(() => import("./support-chat.js?v=nav-stable-1")), { once: true });
 
 function initHomeHeader() {
   const header = document.querySelector(".topbar");
@@ -43,7 +43,15 @@ function initHomeHeader() {
   const language = nav?.querySelector(".language-switcher");
 
   if (!header || !nav || !toggle) return;
-  if (language) header.insertBefore(language, toggle);
+  // Keep the desktop controls in the same navigation as the planner.
+  const mobileHeader = window.matchMedia("(max-width: 760px)");
+  const positionLanguage = () => {
+    if (!language) return;
+    if (mobileHeader.matches) header.insertBefore(language, toggle);
+    else nav.insertBefore(language, nav.querySelector(".auth-status"));
+  };
+  positionLanguage();
+  mobileHeader.addEventListener("change", positionLanguage);
 
   const closeMenu = () => {
     nav.classList.remove("is-open");

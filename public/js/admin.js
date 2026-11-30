@@ -8,10 +8,10 @@ import {
   updateAdminUserRole,
   updateAdminUserVip,
   updateAuthNav
-} from "./auth.js?v=js-recovery-1";
-import { formatBudgetText, initCurrencySelector } from "./currency.js?v=js-recovery-1";
-import { applyTranslations, getLanguage, initLanguageSelector, t } from "./i18n.js?v=perf-1";
-import { escapeHtml } from "./html-utils.js?v=js-recovery-1";
+} from "./auth.js?v=nav-stable-1";
+import { formatBudgetText, initCurrencySelector } from "./currency.js?v=nav-stable-1";
+import { applyTranslations, getLanguage, initLanguageSelector, t } from "./i18n.js?v=nav-stable-1";
+import { escapeHtml } from "./html-utils.js?v=nav-stable-1";
 
 const adminMessage = document.getElementById("adminMessage");
 const adminPageContent = document.getElementById("adminPageContent");

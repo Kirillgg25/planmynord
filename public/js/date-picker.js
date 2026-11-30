@@ -1,4 +1,4 @@
-import { escapeHtml } from "./html-utils.js?v=js-recovery-1";
+import { escapeHtml } from "./html-utils.js?v=nav-stable-1";
 
 export function createDateRangePicker({
   fields,

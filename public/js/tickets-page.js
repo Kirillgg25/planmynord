@@ -1,9 +1,9 @@
-import { updateAuthNav } from "./auth.js?v=js-recovery-1";
-import { initCurrencySelector } from "./currency.js?v=js-recovery-1";
-import { getLanguage, initLanguageSelector, t } from "./i18n.js?v=perf-1";
-import { createDateRangePicker } from "./date-picker.js?v=js-recovery-1";
-import { createPopupController } from "./popup-controller.js?v=js-recovery-1";
-import { escapeHtml } from "./html-utils.js?v=js-recovery-1";
+import { updateAuthNav } from "./auth.js?v=nav-stable-1";
+import { initCurrencySelector } from "./currency.js?v=nav-stable-1";
+import { getLanguage, initLanguageSelector, t } from "./i18n.js?v=nav-stable-1";
+import { createDateRangePicker } from "./date-picker.js?v=nav-stable-1";
+import { createPopupController } from "./popup-controller.js?v=nav-stable-1";
+import { escapeHtml } from "./html-utils.js?v=nav-stable-1";
 
 const form = document.getElementById("ticketSearchForm");
 const summary = document.getElementById("ticketSearchSummary");

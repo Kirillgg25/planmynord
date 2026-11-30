@@ -24,8 +24,8 @@
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
   <link href="https://api.mapbox.com/mapbox-gl-js/v3.23.1/mapbox-gl.css" rel="stylesheet" />
   <script src="https://api.mapbox.com/mapbox-gl-js/v3.23.1/mapbox-gl.js"></script>
-  <link rel="stylesheet" href="style.css?v=beta-1" />
-  <script type="module" src="./js/things-page.js?v=js-recovery-1"></script>
+  <link rel="stylesheet" href="style.css?v=nav-stable-1" />
+  <script type="module" src="./js/things-page.js?v=nav-stable-1"></script>
 </head>
 <body data-title-key="things.title">
   <header class="topbar">
@@ -37,7 +37,7 @@
       <a href="things.html" data-i18n="nav.things">Что делать</a>
       <a href="tickets.html" data-i18n="nav.tickets">Билеты</a>
       <a href="account.html" data-i18n="nav.account">Профиль</a>
-    </nav>
+    <span data-nav-placeholder="language" aria-hidden="true"></span><span class="auth-status" aria-live="polite"></span></nav>
   </header>
 
   <main class="page-content things-page">
@@ -108,7 +108,7 @@
       <a href="me.html" data-i18n="me.nav">Om meg</a>
     <a href="refund.html">Angrerett</a>
   </nav>
-  <script type="module" src="./js/support-chat.js?v=js-recovery-1"></script>
+  <script type="module" src="./js/support-chat.js?v=nav-stable-1"></script>
 </body>
 </html>
 

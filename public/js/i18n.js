@@ -1,4 +1,4 @@
-import { createPopupController } from "./popup-controller.js?v=js-recovery-1";
+import { createPopupController } from "./popup-controller.js?v=nav-stable-1";
 
 const LANGUAGE_KEY = "tripplannerLanguage";
 
@@ -1858,6 +1858,7 @@ export function initLanguageSelector() {
     document.dispatchEvent(new CustomEvent("languagechange"));
   });
 
+  nav.querySelector('[data-nav-placeholder="language"]')?.remove();
   nav.appendChild(wrapper);
   applyTranslations();
 }

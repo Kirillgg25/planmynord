@@ -6,7 +6,7 @@
   <meta name="referrer" content="no-referrer" />
   <title>Профиль</title>
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
-  <link rel="stylesheet" href="style.css?v=beta-1" />
+  <link rel="stylesheet" href="style.css?v=nav-stable-1" />
 </head>
 <body data-title-key="account.title">
   <header class="topbar">
@@ -18,7 +18,7 @@
       <a href="things.html" data-i18n="nav.things">Что делать</a>
       <a href="tickets.html" data-i18n="nav.tickets">Билеты</a>
       <a href="account.html" data-i18n="nav.account">Профиль</a>
-    </nav>
+    <span data-nav-placeholder="currency" aria-hidden="true"></span><span data-nav-placeholder="language" aria-hidden="true"></span><span class="auth-status" aria-live="polite"></span></nav>
   </header>
 
   <main class="page-content auth-page account-modern-page">
@@ -127,9 +127,9 @@
     </nav>
   </footer>
 
-  <script defer src="./js/vendor/zxcvbn.js?v=js-recovery-1"></script>
-  <script type="module" src="./js/account.js?v=js-recovery-1"></script>
-  <script type="module" src="./js/support-chat.js?v=js-recovery-1"></script>
+  <script defer src="./js/vendor/zxcvbn.js?v=nav-stable-1"></script>
+  <script type="module" src="./js/account.js?v=nav-stable-1"></script>
+  <script type="module" src="./js/support-chat.js?v=nav-stable-1"></script>
 </body>
 </html>
 
